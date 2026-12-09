@@ -30,26 +30,26 @@ My interests include computer vision, deep learning, CNNs and transformers, real
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌿 Kenko</h3>
+      <h3>🌿 <a href="https://kenko-app-iota.vercel.app/">Kenko</a></h3>
       <a href="https://github.com/jai050803/jai050803/blob/main/kenko.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/kenko.png" alt="Kenko project preview" width="90%" /></a>
-      <p>Featured project · Details and links coming soon.</p>
+      <p>Physiotherapy centre platform with separate doctor and admin dashboards, built on Next.js and Vercel.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ Revro</h3>
+      <h3>⚡ <a href="https://revro.in">Revro</a></h3>
       <a href="https://github.com/jai050803/jai050803/blob/main/revro.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/revro.png" alt="Revro project preview" width="90%" /></a>
-      <p>Featured project · Details and links coming soon.</p>
+      <p>DJ business platform with Cloudinary video handling, admin calendar and booking management, and revenue views.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✨ Aabhar</h3>
+      <h3>✨ <a href="https://aabhar.co">Aabhar</a></h3>
       <a href="https://github.com/jai050803/jai050803/blob/main/aabhar.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/aabhar.png" alt="Aabhar project preview" width="90%" /></a>
-      <p>Featured project · Details and links coming soon.</p>
+      <p>Cookware e-commerce site.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏠 Rentdoor</h3>
+      <h3>🏠 <a href="https://www.rentdoor.in">RentDoor</a></h3>
       <a href="https://github.com/jai050803/jai050803/blob/main/rentdoor.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/rentdoor.png" alt="Rentdoor project preview" width="90%" /></a>
-      <p>Featured project · Details and links coming soon.</p>
+      <p>Rental visit-to-booking workflow with admin portal and AI workflow automation; ~680 visitors and 2,000+ page views in the last 30 days.</p>
     </td>
   </tr>
 </table>
