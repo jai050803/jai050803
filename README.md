@@ -31,24 +31,24 @@ My interests include computer vision, deep learning, CNNs and transformers, real
   <tr>
     <td width="50%" valign="top">
       <h3>🌿 Kenko</h3>
-      <a href="https://github.com/jai050803/jai050803/blob/main/kenko.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/kenko.png" alt="Kenko project preview" width="100%" /></a>
+      <a href="https://github.com/jai050803/jai050803/blob/main/kenko.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/kenko.png" alt="Kenko project preview" width="90%" /></a>
       <p>Featured project · Details and links coming soon.</p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Revro</h3>
-      <a href="https://github.com/jai050803/jai050803/blob/main/revro.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/revro.png" alt="Revro project preview" width="100%" /></a>
+      <a href="https://github.com/jai050803/jai050803/blob/main/revro.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/revro.png" alt="Revro project preview" width="90%" /></a>
       <p>Featured project · Details and links coming soon.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>✨ Aabhar</h3>
-      <a href="https://github.com/jai050803/jai050803/blob/main/aabhar.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/aabhar.png" alt="Aabhar project preview" width="100%" /></a>
+      <a href="https://github.com/jai050803/jai050803/blob/main/aabhar.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/aabhar.png" alt="Aabhar project preview" width="90%" /></a>
       <p>Featured project · Details and links coming soon.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🏠 Rentdoor</h3>
-      <a href="https://github.com/jai050803/jai050803/blob/main/rentdoor.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/rentdoor.png" alt="Rentdoor project preview" width="100%" /></a>
+      <a href="https://github.com/jai050803/jai050803/blob/main/rentdoor.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/rentdoor.png" alt="Rentdoor project preview" width="90%" /></a>
       <p>Featured project · Details and links coming soon.</p>
     </td>
   </tr>
@@ -114,31 +114,26 @@ My interests include computer vision, deep learning, CNNs and transformers, real
 ## GitHub at a glance
 
 <p align="center">
-  <a href="https://github.com/jai050803"><img src="https://img.shields.io/github/followers/jai050803?label=Followers&style=for-the-badge&color=2F81F7" alt="GitHub followers" /></a>
-  <a href="https://github.com/jai050803?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-Explore-181717?style=for-the-badge&logo=github" alt="Explore public repositories" /></a>
+  <a href="https://github.com/jai050803"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/profile-stats.svg" alt="GitHub profile statistics and top languages" width="100%" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/jai050803"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=jai050803&show_icons=true&hide_border=true&theme=radical&rank_icon=github&cache_seconds=86400" alt="GitHub stats: stars, commits, pull requests and issues" /></a>
-  <a href="https://github.com/jai050803?tab=repositories"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jai050803&layout=compact&langs_count=8&hide_border=true&theme=radical&cache_seconds=86400" alt="Most-used languages across public repositories" /></a>
-</p>
+<p align="center"><a href="https://github.com/jai050803">Repositories</a> · <a href="https://github.com/jai050803?tab=followers">Followers</a> · Stats refresh weekly</p>
 
-<p align="center">
-  <a href="https://github.com/jai050803"><img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=jai050803&theme=redical&hide_border=true&area=true&cache_seconds=86400" alt="GitHub contribution activity graph" /></a>
-</p>
+## Certificates & gallery
 
-## Gallery
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_certificate.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_certificate.jpeg" alt="Best project certificate" width="170" /></a><br><b>Best Project</b></td>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/chatper_publication.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/chatper_publication.jpeg" alt="Chapter publication certificate" width="170" /></a><br><b>Chapter Publication</b></td>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/full-stack_certificate.jpg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/full-stack_certificate.jpg" alt="Full-stack certificate" width="170" /></a><br><b>Full-Stack</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours.jpeg" alt="Dean's honours recognition" width="170" /></a><br><b>Dean's Honours</b></td>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/deep_data_hackathon.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data_hackathon.png" alt="Deep Data hackathon" width="170" /></a><br><b>Deep Data Hackathon</b></td>
+    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_trophy.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_trophy.jpeg" alt="Best project trophy" width="170" /></a><br><b>Project Award</b></td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/jai050803/jai050803/blob/main/best_project_certificate.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_certificate.jpeg" alt="Best project certificate" width="31%" /></a>
-  <a href="https://github.com/jai050803/jai050803/blob/main/best_project_trophy.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_trophy.jpeg" alt="Best project trophy" width="31%" /></a>
-  <a href="https://github.com/jai050803/jai050803/blob/main/deep_data_hackathon.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data_hackathon.png" alt="Deep Data hackathon" width="31%" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/jai050803/jai050803/blob/main/dean_honours.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours.jpeg" alt="Dean's honours" width="31%" /></a>
-  <a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_1.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_1.jpeg" alt="Dean's honours recognition" width="31%" /></a>
-  <a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_2.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_2.jpeg" alt="Dean's honours recognition" width="31%" /></a>
-</p>
+<p align="center"><b>More certificates (PDF):</b> <a href="https://github.com/jai050803/jai050803/blob/main/data_science_certificate.pdf">Data Science</a> · <a href="https://github.com/jai050803/jai050803/blob/main/data_visualization_certificate.pdf">Data Visualization</a> · <a href="https://github.com/jai050803/jai050803/blob/main/ml_certificate.pdf">Machine Learning</a></p>
 
 <p align="center"><i>Always learning, building, and looking for meaningful problems to solve.</i></p>
