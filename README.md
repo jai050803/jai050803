@@ -121,31 +121,23 @@ My interests include computer vision, deep learning, CNNs and transformers, real
 
 ## Certificates & gallery
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_certificate.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_certificate.jpeg" alt="Best Project Certificate" width="150" /></a><br><b>Best Project Certificate</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/chatper_publication.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/chatper_publication.jpeg" alt="Chapter Publication" width="150" /></a><br><b>Chapter Publication</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/full-stack_certificate.jpg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/full-stack_certificate.jpg" alt="Full-Stack Certificate" width="150" /></a><br><b>Full-Stack Certificate</b></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_certificate.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_certificate.jpeg" alt="Best Project" width="100" /></a><br><small>Best Project</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/chatper_publication.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/chatper_publication.jpeg" alt="Chapter Publication" width="100" /></a><br><small>Chapter Publication</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/full-stack_certificate.jpg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/full-stack_certificate.jpg" alt="Full-Stack" width="100" /></a><br><small>Full-Stack</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours.jpeg" alt="Dean’s Honours" width="100" /></a><br><small>Dean’s Honours</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_1.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_1.jpeg" alt="Dean’s Honours 1" width="100" /></a><br><small>Dean’s Honours 1</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_2.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_2.jpeg" alt="Dean’s Honours 2" width="100" /></a><br><small>Dean’s Honours 2</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_4.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_4.jpeg" alt="Dean’s Honours 4" width="100" /></a><br><small>Dean’s Honours 4</small></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours.jpeg" alt="Dean’s Honours" width="150" /></a><br><b>Dean’s Honours</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_1.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_1.jpeg" alt="Dean’s Honours · 1" width="150" /></a><br><b>Dean’s Honours · 1</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_2.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_2.jpeg" alt="Dean’s Honours · 2" width="150" /></a><br><b>Dean’s Honours · 2</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/dean_honours_4.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/dean_honours_4.jpeg" alt="Dean’s Honours · 4" width="150" /></a><br><b>Dean’s Honours · 4</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/deep_data.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data.jpeg" alt="Deep Data" width="150" /></a><br><b>Deep Data</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/deep-data_2.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep-data_2.jpeg" alt="Deep Data · 2" width="150" /></a><br><b>Deep Data · 2</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/deep_data_hackathon.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data_hackathon.png" alt="Deep Data Hackathon" width="150" /></a><br><b>Deep Data Hackathon</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/mind_benders.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/mind_benders.jpeg" alt="Mind Benders" width="150" /></a><br><b>Mind Benders</b></td>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_trophy.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_trophy.jpeg" alt="Project Award" width="150" /></a><br><b>Project Award</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/jai050803/jai050803/blob/main/startup_incubation_loi.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/startup_incubation_loi.png" alt="Startup Incubation LOI" width="150" /></a><br><b>Startup Incubation LOI</b></td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/deep_data.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data.jpeg" alt="Deep Data" width="100" /></a><br><small>Deep Data</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/deep-data_2.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep-data_2.jpeg" alt="Deep Data 2" width="100" /></a><br><small>Deep Data 2</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/deep_data_hackathon.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/deep_data_hackathon.png" alt="Hackathon" width="100" /></a><br><small>Hackathon</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/mind_benders.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/mind_benders.jpeg" alt="Mind Benders" width="100" /></a><br><small>Mind Benders</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/best_project_trophy.jpeg"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/best_project_trophy.jpeg" alt="Project Award" width="100" /></a><br><small>Project Award</small></td>
+    <td align="center" valign="top" width="14%"><a href="https://github.com/jai050803/jai050803/blob/main/startup_incubation_loi.png"><img src="https://raw.githubusercontent.com/jai050803/jai050803/main/startup_incubation_loi.png" alt="Incubation LOI" width="100" /></a><br><small>Incubation LOI</small></td>
   </tr>
 </table>
 
